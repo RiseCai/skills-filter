@@ -28,14 +28,23 @@ skills-filter/
 
 ## 版本规划
 
-### V0.1 设计阶段 ✅ 已完成
+### V0.1 设计阶段 ✅ 已完成 (2026-03-06)
 - [x] 技能收集表字段设计
 - [x] 分类体系 V1.0
 - [x] 安全扫描工具链
 - [x] Benchmark 测试集
 - [x] 认证标准文档
+- [x] 工程管理基础设施
 
-### V0.2 实施阶段 🔄 进行中
+### V0.2 实施阶段 🔄 进行中 (2026-03-06 启动)
+
+**实施文档**：
+- [搭建飞书多维表格指南](implementation/01-feishu-table-setup.md)
+- [首批试点 Skill 清单](implementation/02-pilot-skills.md)
+- [试点执行计划](implementation/03-execution-plan.md)
+- [环境部署脚本](implementation/setup-environment.sh)
+
+**任务清单**：
 - [ ] 搭建飞书多维表格
 - [ ] 部署安全扫描环境
 - [ ] 选定首批试点 Skill
