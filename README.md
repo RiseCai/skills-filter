@@ -57,10 +57,14 @@ skills-filter/
 │   ├── security-self-assessment.md     # 安全自评问卷
 │   └── benchmark-report.md             # 测试报告模板
 ├── tools/                   # 工具脚本
-│   ├── security-scan/       # 安全扫描脚本
-│   └── benchmark/           # 性能测试脚本
+│   └── security-scan.sh     # 一键安全扫描
+├── .github/                 # GitHub 配置
+│   ├── workflows/           # CI/CD 工作流
+│   └── ISSUE_TEMPLATE/      # Issue 模板
 ├── README.md
-└── CHANGELOG.md
+├── CHANGELOG.md
+├── PROJECT.md               # 项目管理
+└── CONTRIBUTING.md          # 贡献指南
 ```
 
 ---

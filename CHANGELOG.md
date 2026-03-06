@@ -7,6 +7,20 @@
 
 ## [Unreleased]
 
+### Added
+- 添加项目管理文档 (PROJECT.md)
+- 添加贡献指南 (CONTRIBUTING.md)
+- 添加 GitHub Actions 工作流
+  - 安全扫描自动化
+  - 文档检查
+- 添加 Issue 模板
+  - Bug 报告
+  - 功能请求
+  - 认证申请
+
+### Changed
+- 更新 README，完善项目结构说明
+
 ## [0.1.0] - 2026-03-06
 
 ### Added
